@@ -1,0 +1,215 @@
+﻿<Window x:Class="RealEstateAgencyApp.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Панель риэлтора"
+        Height="700"
+        Width="1250"
+        WindowStartupLocation="CenterScreen"
+        Background="#ECECEC">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="90"/>
+        </Grid.RowDefinitions>
+
+
+        <Border Grid.Row="0" Background="#D7C29A">
+            <Grid Margin="20,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="25"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Text="Я ДОМА"
+                   VerticalAlignment="Center"
+                   FontSize="22"
+                   Foreground="White"/>
+
+                <TextBlock Grid.Column="1"
+                   Text="Объекты"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   FontWeight="SemiBold"
+                   Cursor="Hand"
+                   MouseLeftButtonUp="OpenPropertiesTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="3"
+                   Text="Осмотры"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   Cursor="Hand"
+                   MouseLeftButtonUp="OpenViewingsTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="5"
+                   Text="Инспекции"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   Cursor="Hand"
+                   MouseLeftButtonUp="OpenInspectionsTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="7"
+                   Text="Контракты"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   Cursor="Hand"
+                   MouseLeftButtonUp="OpenContractsTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="9"
+                            Text="Пользователи"
+                            VerticalAlignment="Center"
+                            FontSize="16"
+                            Foreground="White"
+                            Cursor="Hand"
+                            MouseLeftButtonUp="OpenUsersTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="11"
+           Text="Риэлторы"
+           VerticalAlignment="Center"
+           FontSize="16"
+           Foreground="White"
+           Cursor="Hand"
+           MouseLeftButtonUp="OpenRealtorsTextBlock_MouseLeftButtonUp"/>
+
+                <TextBlock Grid.Column="13"
+                   Text="Покупатели"
+                   VerticalAlignment="Center"
+                   FontSize="16"
+                   Foreground="White"
+                   FontWeight="Regular"/>
+
+                <TextBlock Grid.Column="15"
+           Text="Собственники"
+           VerticalAlignment="Center"
+           FontSize="16"
+           Foreground="White"
+           Cursor="Hand"
+           MouseLeftButtonUp="OpenOwnersTextBlock_MouseLeftButtonUp"/>
+                
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="25">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="15"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Объекты недвижимости"
+                       FontSize="28"
+                       FontWeight="SemiBold"
+                       Foreground="#2E2E2E"
+                       Margin="5"/>
+
+            <DataGrid x:Name="PropertiesDataGrid"
+                      Grid.Row="2"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      IsReadOnly="True"
+                      HeadersVisibility="Column"
+                      Background="White"
+                      BorderThickness="0"
+                      RowHeight="42"
+                      FontSize="15"
+                      SelectionMode="Single"
+                      GridLinesVisibility="Horizontal"
+                      HorizontalGridLinesBrush="#DDDDDD"
+                      VerticalGridLinesBrush="Transparent">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding ID_Property}" Width="70"/>
+                    <DataGridTextColumn Header="ID риэлтора" Binding="{Binding ID_Realtor}" Width="110"/>
+                    <DataGridTextColumn Header="ID собственника" Binding="{Binding ID_Owner}" Width="130"/>
+                    <DataGridTextColumn Header="Площадь" Binding="{Binding Area}" Width="120"/>
+                    <DataGridTextColumn Header="Цена" Binding="{Binding Price}" Width="150"/>
+                    <DataGridTextColumn Header="Адрес" Binding="{Binding Address}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Grid Grid.Row="2" Margin="25,0,25,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="160"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="160"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="160"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="160"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="160"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Column="1"
+                    Content="Добавить объект"
+                    Height="42"
+                    Background="#D7C29A"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="AddPropertyButton_Click"/>
+
+            <Button Grid.Column="3"
+                    Content="Редактировать"
+                    Height="42"
+                    Background="#C9A96E"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="EditPropertyButton_Click"/>
+
+            <Button Grid.Column="5"
+                    Content="Удалить"
+                    Height="42"
+                    Background="#A55C5C"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="DeletePropertyButton_Click"/>
+
+            <Button Grid.Column="7"
+                    Content="Обновить"
+                    Height="42"
+                    Background="#888888"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="RefreshButton_Click"/>
+
+            <Button Grid.Column="9"
+                    Content="Выйти"
+                    Height="42"
+                    Background="#555555"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="ExitButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>

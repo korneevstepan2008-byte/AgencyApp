@@ -1,0 +1,140 @@
+﻿<Window x:Class="RealEstateAgencyApp.AddPropertyWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление объекта"
+        Height="520"
+        Width="700"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#ECECEC">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="25"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="70"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Добавление объекта недвижимости"
+                   FontSize="28"
+                   FontWeight="SemiBold"
+                   Foreground="#2E2E2E"/>
+
+        <Border Grid.Row="2"
+                Background="White"
+                CornerRadius="10"
+                Padding="25">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="15"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="15"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="15"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="15"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="180"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="ID риэлтора:"
+                           Grid.Row="0"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           FontSize="16"/>
+
+                <TextBox x:Name="RealtorIdTextBox"
+                         Grid.Row="0"
+                         Grid.Column="1"
+                         Height="35"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="ID собственника:"
+                           Grid.Row="2"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           FontSize="16"/>
+
+                <TextBox x:Name="OwnerIdTextBox"
+                         Grid.Row="2"
+                         Grid.Column="1"
+                         Height="35"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Площадь:"
+                           Grid.Row="4"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           FontSize="16"/>
+
+                <TextBox x:Name="AreaTextBox"
+                         Grid.Row="4"
+                         Grid.Column="1"
+                         Height="35"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Цена:"
+                           Grid.Row="6"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           FontSize="16"/>
+
+                <TextBox x:Name="PriceTextBox"
+                         Grid.Row="6"
+                         Grid.Column="1"
+                         Height="35"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Адрес:"
+                           Grid.Row="8"
+                           Grid.Column="0"
+                           VerticalAlignment="Top"
+                           FontSize="16"/>
+
+                <TextBox x:Name="AddressTextBox"
+                         Grid.Row="8"
+                         Grid.Column="1"
+                         FontSize="15"
+                         Padding="8"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True" Margin="0,0,0,40"/>
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center">
+            <Button Content="Сохранить"
+                    Width="140"
+                    Height="40"
+                    Margin="0,0,15,0"
+                    Background="#D7C29A"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="SaveButton_Click"/>
+
+            <Button Content="Отмена"
+                    Width="120"
+                    Height="40"
+                    Background="#666666"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="CancelButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

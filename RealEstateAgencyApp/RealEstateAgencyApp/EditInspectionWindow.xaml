@@ -1,0 +1,124 @@
+﻿<Window x:Class="RealEstateAgencyApp.EditInspectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование инспекции"
+        Height="500"
+        Width="720"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#ECECEC">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="90"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#D7C29A">
+            <Grid Margin="20,0">
+                <TextBlock Text="Я ДОМА"
+                           VerticalAlignment="Center"
+                           FontSize="22"
+                           Foreground="White"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="35,25,35,15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="25"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="12"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="20"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="12"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="20"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="12"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="Редактирование инспекции"
+                       FontSize="28"
+                       FontWeight="SemiBold"
+                       Foreground="#2E2E2E"/>
+
+            <TextBlock Grid.Row="2"
+                       Text="Дата инспекции"
+                       FontSize="15"
+                       Foreground="#444444"/>
+
+            <DatePicker x:Name="InspectionDatePicker"
+                        Grid.Row="4"
+                        Height="42"
+                        FontSize="15"
+                        Background="White"
+                        BorderBrush="#D0D0D0"
+                        BorderThickness="1"/>
+
+            <TextBlock Grid.Row="6"
+                       Text="Результат инспекции"
+                       FontSize="15"
+                       Foreground="#444444"/>
+
+            <TextBox x:Name="ResultTextBox"
+                     Grid.Row="8"
+                     Height="90"
+                     FontSize="15"
+                     TextWrapping="Wrap"
+                     AcceptsReturn="True"
+                     VerticalScrollBarVisibility="Auto"
+                     Background="White"
+                     BorderBrush="#D0D0D0"
+                     BorderThickness="1"
+                     Padding="10"/>
+
+            <TextBlock Grid.Row="10"
+                       Text="Оценочная стоимость"
+                       FontSize="15"
+                       Foreground="#444444"/>
+
+            <TextBox x:Name="EstimatedPriceTextBox"
+                     Grid.Row="12"
+                     Height="42"
+                     FontSize="15"
+                     Background="White"
+                     BorderBrush="#D0D0D0"
+                     BorderThickness="1"
+                     Padding="10"/>
+        </Grid>
+
+        <Grid Grid.Row="2" Margin="35,0,35,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="170"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="170"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Column="1"
+                    Content="Сохранить"
+                    Height="42"
+                    Background="#D7C29A"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="SaveButton_Click"/>
+
+            <Button Grid.Column="3"
+                    Content="Отмена"
+                    Height="42"
+                    Background="#666666"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="CancelButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>

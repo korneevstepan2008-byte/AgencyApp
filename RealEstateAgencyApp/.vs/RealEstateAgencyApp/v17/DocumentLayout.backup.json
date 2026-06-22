@@ -1,0 +1,972 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realestateagencyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realestateagencyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\ownerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\ownerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\buyerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\buyerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\buyerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\buyerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorviewingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorviewingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\ownerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\ownerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorcontractswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorcontractswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorcontractswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorcontractswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorinspectionswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorinspectionswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorinspectionswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorinspectionswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\realtorviewingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\realtorviewingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\userswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\userswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\userswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\userswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editownerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editownerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editownerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editownerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addownerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addownerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addownerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addownerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editviewingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editviewingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\edituserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\edituserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editrealtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editrealtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editinspectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editinspectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editcontractwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editcontractwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editbuyerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editbuyerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\clientviewingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\clientviewingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addviewingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addviewingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\adduserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\adduserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addrealtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addrealtorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addpropertywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addinspectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addinspectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addcontractwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addcontractwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addbuyerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addbuyerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addbuyerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addbuyerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editviewingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editviewingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editbuyerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editbuyerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editrealtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editrealtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addrealtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addrealtorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\edituserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\edituserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\adduserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\adduserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editcontractwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editcontractwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addcontractwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addcontractwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editinspectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editinspectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addinspectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addinspectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addviewingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addviewingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\addpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\addpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\editpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\editpropertywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\clientviewingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\clientviewingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|c:\\users\\wkorn\\source\\repos\\realestateagencyapp\\realestateagencyapp\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3D50900-C714-4B11-B7E2-978BF69B312E}|RealEstateAgencyApp\\RealEstateAgencyApp.csproj|solutionrelative:realestateagencyapp\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BuyersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\BuyersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\BuyersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\BuyersWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\BuyersWindow.xaml.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAQwNoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:33:45.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAAwKsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T18:19:30.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OwnersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\OwnersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\OwnersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\OwnersWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\OwnersWindow.xaml.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwKoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:19:05.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AdminWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T18:19:07.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\ClientWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T18:16:17.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RealEstateAgencyApp.csproj",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealEstateAgencyApp.csproj",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealEstateAgencyApp.csproj",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealEstateAgencyApp.csproj",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealEstateAgencyApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-21T15:11:15.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RealtorViewingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorViewingsWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorViewingsWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorViewingsWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorViewingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T20:08:26.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\MainWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T14:50:32.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BuyersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\BuyersWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\BuyersWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\BuyersWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\BuyersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:30:47.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OwnersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\OwnersWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\OwnersWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\OwnersWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\OwnersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T18:18:19.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RealtorContractsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorContractsWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorContractsWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorContractsWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorContractsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T15:40:44.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RealtorContractsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorContractsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorContractsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorContractsWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorContractsWindow.xaml.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAgwAwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:41:51.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RealtorInspectionsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorInspectionsWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorInspectionsWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorInspectionsWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorInspectionsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T21:11:28.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RealtorInspectionsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorInspectionsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorInspectionsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorInspectionsWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorInspectionsWindow.xaml.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAmwMoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:12:13.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RealtorsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorsWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorsWindow.xaml.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAwNEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:12:13.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RealtorsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorsWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorsWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorsWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:10:18.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RealtorViewingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorViewingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RealtorViewingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RealtorViewingsWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\RealtorViewingsWindow.xaml.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAcwMsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:09:03.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RegisterWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T17:43:39.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\UsersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\UsersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\UsersWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\UsersWindow.xaml.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAIwOwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:06:23.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UsersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\UsersWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\UsersWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\UsersWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\UsersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T16:05:22.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddOwnerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddOwnerWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddOwnerWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddOwnerWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddOwnerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T18:20:44.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddOwnerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddOwnerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddOwnerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddOwnerWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddOwnerWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:23:21.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditOwnerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditOwnerWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditOwnerWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditOwnerWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditOwnerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T18:24:09.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EditOwnerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditOwnerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditOwnerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditOwnerWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditOwnerWindow.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:24:35.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EditViewingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditViewingWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditViewingWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditViewingWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditViewingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T20:47:52.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditUserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditUserWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditUserWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditUserWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditUserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T16:19:26.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EditRealtorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditRealtorWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditRealtorWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditRealtorWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditRealtorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:14:00.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditPropertyWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditPropertyWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditPropertyWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditPropertyWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditPropertyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T20:01:41.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditInspectionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditInspectionWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditInspectionWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditInspectionWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditInspectionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T21:16:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EditContractWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditContractWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditContractWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditContractWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditContractWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T15:44:47.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EditBuyerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditBuyerWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditBuyerWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditBuyerWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditBuyerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:35:36.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientViewingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientViewingsWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\ClientViewingsWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientViewingsWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\ClientViewingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T19:02:52.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\App.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\App.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\App.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T18:05:31.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddViewingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddViewingWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddViewingWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddViewingWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddViewingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T20:41:50.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AddUserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddUserWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddUserWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddUserWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddUserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T16:18:01.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddRealtorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddRealtorWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddRealtorWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddRealtorWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddRealtorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:12:35.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AddPropertyWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddPropertyWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddPropertyWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddPropertyWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddPropertyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T19:56:20.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AddInspectionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddInspectionWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddInspectionWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddInspectionWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddInspectionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-21T21:13:17.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AddContractWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddContractWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddContractWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddContractWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddContractWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T15:43:32.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AddBuyerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddBuyerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddBuyerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddBuyerWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddBuyerWindow.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:35:11.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AddBuyerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddBuyerWindow.xaml",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddBuyerWindow.xaml",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddBuyerWindow.xaml",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddBuyerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T17:34:27.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EditViewingWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditViewingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditViewingWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditViewingWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditViewingWindow.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:49:01.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ClientWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\ClientWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\ClientWindow.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T18:18:08.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAF0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T14:50:28.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T17:46:48.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EditBuyerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditBuyerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditBuyerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditBuyerWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditBuyerWindow.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAqwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:36:51.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EditRealtorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditRealtorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditRealtorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditRealtorWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditRealtorWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:14:45.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddRealtorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddRealtorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddRealtorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddRealtorWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddRealtorWindow.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:13:30.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "EditUserWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditUserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditUserWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditUserWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditUserWindow.xaml.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAAANsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:20:19.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AddUserWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddUserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddUserWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddUserWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddUserWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:18:56.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EditContractWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditContractWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditContractWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditContractWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditContractWindow.xaml.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAwPYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:45:19.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AddContractWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddContractWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddContractWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddContractWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddContractWindow.xaml.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:44:22.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EditInspectionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditInspectionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditInspectionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditInspectionWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditInspectionWindow.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:17:23.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AddInspectionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddInspectionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddInspectionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddInspectionWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddInspectionWindow.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:16:16.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AddViewingWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddViewingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddViewingWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddViewingWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddViewingWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:43:46.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AddPropertyWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddPropertyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\AddPropertyWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\AddPropertyWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\AddPropertyWindow.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:56:48.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EditPropertyWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditPropertyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\EditPropertyWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\EditPropertyWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\EditPropertyWindow.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAIBJwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:02:38.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ClientViewingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientViewingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\ClientViewingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\ClientViewingsWindow.xaml.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\ClientViewingsWindow.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAIBJwGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:08:28.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\Models\\Property.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\Models\\Property.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\Models\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:10:05.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "RealEstateAgencyApp\\Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\wkorn\\source\\repos\\RealEstateAgencyApp\\RealEstateAgencyApp\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "RealEstateAgencyApp\\Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:11:53.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

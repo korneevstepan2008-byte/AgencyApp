@@ -1,0 +1,169 @@
+﻿<Window x:Class="RealEstateAgencyApp.AddContractWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление контракта"
+        Height="620"
+        Width="700"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#ECECEC">
+
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="80"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#D7C29A" CornerRadius="6">
+            <TextBlock Text="Добавление контракта"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Center"
+                       FontSize="22"
+                       Foreground="White"
+                       FontWeight="SemiBold"/>
+        </Border>
+
+        <Border Grid.Row="2" Background="White" CornerRadius="8" Padding="25">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="55"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="170"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="130"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Покупатель:"
+                           Grid.Row="0"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <ComboBox x:Name="BuyerComboBox"
+                          Grid.Row="0"
+                          Grid.Column="1"
+                          Height="36"
+                          FontSize="14"
+                          VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Объект:"
+                           Grid.Row="1"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <ComboBox x:Name="PropertyComboBox"
+                          Grid.Row="1"
+                          Grid.Column="1"
+                          Height="36"
+                          FontSize="14"
+                          VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Собственник:"
+                           Grid.Row="2"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <ComboBox x:Name="OwnerComboBox"
+                          Grid.Row="2"
+                          Grid.Column="1"
+                          Height="36"
+                          FontSize="14"
+                          VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Риэлтор:"
+                           Grid.Row="3"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <ComboBox x:Name="RealtorComboBox"
+                          Grid.Row="3"
+                          Grid.Column="1"
+                          Height="36"
+                          FontSize="14"
+                          VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="Комиссия:"
+                           Grid.Row="4"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <TextBox x:Name="CommissionTextBox"
+                         Grid.Row="4"
+                         Grid.Column="1"
+                         Height="36"
+                         FontSize="14"
+                         VerticalContentAlignment="Center"/>
+
+                <TextBlock Text="PDF-файл:"
+                           Grid.Row="5"
+                           VerticalAlignment="Center"
+                           FontSize="15"
+                           Foreground="#2E2E2E"/>
+
+                <TextBox x:Name="PdfPathTextBox"
+                         Grid.Row="5"
+                         Grid.Column="1"
+                         Height="36"
+                         FontSize="14"
+                         IsReadOnly="True"
+                         VerticalContentAlignment="Center"
+                         Margin="0,0,10,0"/>
+
+                <Button Grid.Row="5"
+                        Grid.Column="2"
+                        Content="Выбрать"
+                        Height="36"
+                        Background="#C9A96E"
+                        Foreground="White"
+                        BorderThickness="0"
+                        FontSize="14"
+                        Cursor="Hand"
+                        Click="SelectPdfButton_Click"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="3" Margin="0,20,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="150"/>
+                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="150"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Column="1"
+                    Content="Сохранить"
+                    Height="42"
+                    Background="#D7C29A"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="SaveButton_Click"/>
+
+            <Button Grid.Column="3"
+                    Content="Отмена"
+                    Height="42"
+                    Background="#777777"
+                    Foreground="White"
+                    BorderThickness="0"
+                    FontSize="15"
+                    Cursor="Hand"
+                    Click="CancelButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>
